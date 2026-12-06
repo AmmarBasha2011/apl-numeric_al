@@ -1,0 +1,20 @@
+{
+  "name": "numeric_al",
+  "package": "numeric-al",
+  "version": "1.0.0",
+  "title": "مكتبة numeric_al — مكتبة numerical للغة APL للغة APL",
+  "description": "مكتبة numerical للغة APL. كلمات عربية للغة APL تلف حزمة numerical.",
+  "entry": "numeric_al_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "numeric-al"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "numeric_al"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-numeric_al"
+}
